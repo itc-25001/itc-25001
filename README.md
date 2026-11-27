@@ -36,7 +36,7 @@ javaやDB、spring bootを参考書を使って学習して、ポートフォリ
 - 使用技術   :Typescript,React,supabase
 - GithubURL: https://github.com/itc-25001/next_kadai
 
-##Nodejsの課題制作
+##Nodejsの課題制作(未完成)
 - 作品名　  :フォーラムシステム
 - 使用技術  :Typescript,javascript 他README.mdに掲載
 - GithubURL:https://github.com/itc-25001/api_kadai
