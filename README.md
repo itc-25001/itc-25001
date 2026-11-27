@@ -31,6 +31,12 @@ javaやDB、spring bootを参考書を使って学習して、ポートフォリ
 
 
 ### プロジェクト
-- 作品名　:収支管理アプリ
-- 使用技術:Next.js
+## Nextjsの課題制作
+- 作品名    :収支管理アプリ
+- 使用技術   :Typescript,React,supabase
 - GithubURL: https://github.com/itc-25001/next_kadai
+
+##Nodejsの課題制作
+- 作品名　  :フォーラムシステム
+- 使用技術  :Typescript,javascript 他README.mdに掲載
+- GithubURL:https://github.com/itc-25001/api_kadai
