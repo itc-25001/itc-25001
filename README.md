@@ -31,6 +31,6 @@ javaやDB、spring bootを参考書を使って学習して、ポートフォリ
 
 
 ### プロジェクト
-作品名　:収支管理アプリ
-使用技術:Next.js
-GithubURL: https://github.com/itc-25001/next_kadai
+- 作品名　:収支管理アプリ
+- 使用技術:Next.js
+- GithubURL: https://github.com/itc-25001/next_kadai
