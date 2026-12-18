@@ -37,7 +37,7 @@
 
 
 ### プロジェクト
-## Nextjsの課題制作
+## Nextjsの課題制作(個人)
 - 作品名    :収支管理アプリ
 - 使用技術   :Typescript,React,supabase
 - GithubURL: https://github.com/itc-25001/next_kadai
