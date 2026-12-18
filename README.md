@@ -43,7 +43,7 @@
 - GithubURL: https://github.com/itc-25001/next_kadai
 
 ## 2年生で作る進級制作(制作中)
--  作品名 : Limiter-SNS
+-  作品名 : Limiter-SNS(チーム制作2人)
 -  使用技術: typescript,supabase,react,postgresql,figma,vercelなど
 -  GithubURL: https://github.com/itc-25001/limiter-sns
 
