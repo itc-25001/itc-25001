@@ -48,4 +48,4 @@
 -  GithubURL: https://github.com/itc-25001/limiter-sns
 
 ### 連絡先
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s25001@std.it-college.ac.jp)
+## Gmail: [s25001@std.it-college.ac.jp]
