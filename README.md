@@ -47,5 +47,8 @@
 -  使用技術: typescript,supabase,react,postgresql,figma,vercelなど
 -  GithubURL: https://github.com/itc-25001/limiter-sns
 
+### ポートフォリオ
+- 作品名:学習記録アプリ
+- GithubURL: https://github.com/itc-25001/study-tracker
 ### 連絡先
 Gmail: [s25001@std.it-college.ac.jp]
