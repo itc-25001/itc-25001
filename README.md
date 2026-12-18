@@ -9,7 +9,7 @@
 ##### ・Java™プログラミング能力認定試験 3級
 
 ### 今後の目標
-javaやDB、spring bootを参考書を使って学習して、ポートフォリオ作成頑張っていきたい。
+授業で習ったjavascriptを理解できるよう勉強する。
 
 ### 使用言語やフレイムワーク
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
