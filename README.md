@@ -27,6 +27,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![WebStorm](https://skillicons.dev/icons?i=webstorm)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 
@@ -40,3 +41,8 @@
 - 作品名　  :フォーラムシステム
 - 使用技術  :Typescript,javascript 他README.mdに掲載
 - GithubURL:https://github.com/itc-25001/api_kadai
+
+## 進級制作(制作中)
+-  作品名 : Limiter-SNS
+-  使用技術: typescript,supabase,react,postgresql,figma,vercelなど
+-  GithubURL: https://github.com/itc-25001/limiter-sns
