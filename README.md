@@ -9,19 +9,18 @@
 ##### ・Java™プログラミング能力認定試験 3級
 
 ### 今後の目標
-授業で習ったjavascriptを理解できるよう勉強する。
+最近は授業で習ったjavascriptを理解できるよう勉強していきたいです。(2026/1218)
 
 ### 使用言語やフレイムワーク
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)★★★☆☆
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)★★★☆☆
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)★★★☆☆
 
-### 学習中
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+### 学習中(上から優先順位)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)	★★☆☆☆
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)	★★☆☆☆
 
 ### 開発環境ツール
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -37,12 +36,7 @@
 - 使用技術   :Typescript,React,supabase
 - GithubURL: https://github.com/itc-25001/next_kadai
 
-## Nodejsの課題制作(未完成)
-- 作品名　  :フォーラムシステム
-- 使用技術  :Typescript,javascript 他README.mdに掲載
-- GithubURL:https://github.com/itc-25001/api_kadai
-
-## 進級制作(制作中)
+## 2年生で作る進級制作(制作中)
 -  作品名 : Limiter-SNS
 -  使用技術: typescript,supabase,react,postgresql,figma,vercelなど
 -  GithubURL: https://github.com/itc-25001/limiter-sns
